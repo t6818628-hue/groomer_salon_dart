@@ -90,10 +90,10 @@ dart pub get
 
 Запустить приложение:
 ```bash
-
+dart run bin/grooming_salon.dart
 ```
 
 Запустить тесты:
 ```bash
-
+dart test
 ```
